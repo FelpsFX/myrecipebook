@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/MyRecipeBook.Application/MyRecipeBook.Application.csproj" Id="a84cfcdc-0d31-40e8-a8f2-2746df0d6de7" />
+    <Project Path="src/Backend/MyRecipeBook.Domain/MyRecipeBook.Domain.csproj" Id="cc5d7243-3f43-402d-8897-39d7bf98e653" />
+    <Project Path="src/Backend/MyRecipeBook.Infrastructure/MyRecipeBook.Infrastructure.csproj" Id="6f8d0e13-dcc9-4193-85a8-4919db7f310f" />
+    <Project Path="src/Backend/MyRecipeBook.Api/MyRecipeBook.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/MyRecipeBook.Communication/MyRecipeBook.Communication.csproj" Id="32c425fd-bbbc-4fc0-876e-46587a01448f" />
+    <Project Path="src/Shared/MyRecipeBook.Exception/MyRecipeBook.Exception.csproj" Id="f0ad405b-d673-40b2-b75d-5db631caf97d" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
